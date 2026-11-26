@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Israr Ahmad 👋
 
-<!--
-**SALARZAI360/SALARZAI360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ML Engineer | Python Developer | Data Science Enthusiast
 
-Here are some ideas to get you started:
+I build Machine Learning projects with Python, NLP and Data Analysis. I love turning data into useful models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Skills
+- **Language:** Python
+- **ML / Data:** Pandas, NumPy, Scikit-learn, TF-IDF
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+---
+
+### 📌 Featured Project
+**Fake News Detection**
+- ML-based fake news identification using TF-IDF / Bag-of-Words
+- Supervised Classifiers se news ko Real ya Fake batata hai
+
+---
+
+### 📫 Connect With Me
+- 📧 Email: ahmad449295@gmail.com
+- 💼 GitHub: github.com/SALARZAI360
+
+---
+
+> "Learning by Building - One Project at a Time"
