@@ -16,7 +16,7 @@ I build Machine Learning projects with Python, NLP and Data Analysis. I love tur
 ### 📌 Featured Project
 **Fake News Detection**
 - ML-based fake news identification using TF-IDF / Bag-of-Words
-- Supervised Classifiers se news ko Real ya Fake batata hai
+- Classifies news as Real or Fake using Supervised Classifiers
 
 ---
 
